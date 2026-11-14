@@ -1,10 +1,17 @@
 import type { Metadata } from "next";
+import { Inter } from "next/font/google";
 import "./globals.css";
 
+const inter = Inter({
+  subsets: ["latin"],
+  display: "swap",
+  variable: "--font-inter",
+});
+
 export const metadata: Metadata = {
-  title: "Garrett Badeau | Software Engineer",
+  title: "Garrett Badeau | Technology Help for Vermont and New Hampshire Businesses",
   description:
-    "Personal website for Garrett Badeau, a software engineer building product, research, and infrastructure software.",
+    "Garrett Badeau helps Vermont and New Hampshire businesses find, evaluate, and build the right technology solutions.",
 };
 
 export default function RootLayout({
@@ -13,7 +20,7 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="en">
+    <html lang="en" className={inter.variable}>
       <body>{children}</body>
     </html>
   );
