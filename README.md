@@ -7,7 +7,7 @@ Built with Next.js (static export), React, Tailwind CSS 4, and TypeScript.
 
 ## Requirements
 
-Node.js 20.9 or newer.
+Node.js 26 (see `.nvmrc`; `nvm use` picks it up).
 
 ## Development
 
@@ -27,7 +27,7 @@ npm run lint
 npm run build
 ```
 
-CI (`.github/workflows/ci.yml`) runs the same checks on every push and PR.
+CI (`.github/workflows/ci.yml`) runs the same checks on pushes to `main` and pull requests.
 
 ## Build and preview
 

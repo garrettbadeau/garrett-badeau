@@ -13,13 +13,20 @@ const title =
 const description =
   "Garrett Badeau helps Vermont and New Hampshire businesses find, evaluate, and build the right technology solutions.";
 
+const image = {
+  url: "/og-image.png",
+  width: 640,
+  height: 698,
+  alt: "Portrait of Garrett Badeau",
+};
+
 export const metadata: Metadata = {
   metadataBase: new URL("https://garrett-badeau.web.app"),
   title,
   description,
   alternates: { canonical: "/" },
-  openGraph: { title, description, url: "/", type: "website" },
-  twitter: { card: "summary", title, description },
+  openGraph: { title, description, url: "/", type: "website", images: [image] },
+  twitter: { card: "summary", title, description, images: [image.url] },
 };
 
 export default function RootLayout({
