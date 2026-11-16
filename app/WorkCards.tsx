@@ -12,7 +12,7 @@ export default function WorkCards() {
           className="rounded-md border border-slate-200 bg-white p-6 shadow-[0_24px_60px_rgba(15,23,42,0.08)] sm:p-8"
         >
           <article>
-            <div className="flex flex-wrap items-center gap-x-5 gap-y-3">
+            <div className="flex items-center gap-5">
               {study.logo ? (
                 <Link
                   href={study.href}
@@ -20,15 +20,13 @@ export default function WorkCards() {
                   className="shrink-0 rounded-md focus-ring"
                 >
                   <Image
-                    src={study.logo.src}
+                    src={study.logo}
                     alt={`${study.name} logo`}
-                    width={study.logo.width}
-                    height={study.logo.height}
-                    className={study.logo.className ?? "h-16 w-auto"}
+                    className="h-10 w-auto"
                   />
                 </Link>
               ) : null}
-              <div>
+              <div className="min-w-0">
                 <Link
                   href={study.href}
                   className="inline-flex items-center gap-1.5 rounded-md text-lg font-semibold text-slate-900 hover:text-slate-700 focus-ring"
