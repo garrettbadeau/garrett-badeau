@@ -9,7 +9,8 @@ const inter = Inter({
 });
 
 export const metadata: Metadata = {
-  title: "Garrett Badeau | Technology Help for Vermont and New Hampshire Businesses",
+  title:
+    "Garrett Badeau | Technology Help for Vermont and New Hampshire Businesses",
   description:
     "Garrett Badeau helps Vermont and New Hampshire businesses find, evaluate, and build the right technology solutions.",
 };
