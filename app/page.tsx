@@ -28,11 +28,11 @@ export default function Home() {
             width={640}
             height={698}
             priority
-            className="h-64 w-64 rounded-md object-cover shadow-[0_24px_60px_rgba(15,23,42,0.18)] md:h-60 md:w-60"
+            className="mx-auto h-64 w-64 rounded-md object-cover shadow-[0_24px_60px_rgba(15,23,42,0.18)] md:h-60 md:w-60"
           />
           <div>
             <p className="text-sm font-semibold uppercase tracking-[0.18em] text-slate-600">
-              Garrett Badeau &middot; Serving Vermont and New Hampshire
+              Garrett Badeau
             </p>
             <h1 className="mt-4 max-w-2xl text-4xl font-semibold leading-[1.08] tracking-normal md:text-5xl">
               Technology you can trust. A person you can call.
