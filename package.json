@@ -5,8 +5,10 @@
   "scripts": {
     "dev": "next dev",
     "build": "next build",
-    "start": "next start",
-    "lint": "eslint"
+    "lint": "eslint",
+    "preview": "serve out",
+    "format": "prettier --write .",
+    "format:check": "prettier --check ."
   },
   "dependencies": {
     "@remixicon/react": "^4.9.0",
@@ -21,7 +23,11 @@
     "eslint": "^9.39.5",
     "eslint-config-next": "^16.3.2",
     "prettier": "^3.10.1",
+    "serve": "^14.2.8",
     "tailwindcss": "^4.3.3",
     "typescript": "^6.0.3"
+  },
+  "engines": {
+    "node": ">=20.9"
   }
 }

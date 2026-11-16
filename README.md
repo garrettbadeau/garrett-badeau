@@ -1,0 +1,52 @@
+# garrett-badeau
+
+Personal site for Garrett Badeau, who helps Vermont and New Hampshire
+businesses find, evaluate, and build technology solutions.
+
+Built with Next.js (static export), React, Tailwind CSS 4, and TypeScript.
+
+## Requirements
+
+Node.js 20.9 or newer.
+
+## Development
+
+```bash
+npm ci
+npm run dev        # http://localhost:3000
+```
+
+Site copy for the services, "working together" list, and case studies lives in
+`app/content.ts`.
+
+## Checks
+
+```bash
+npm run format:check   # or `npm run format` to fix
+npm run lint
+npm run build
+```
+
+CI (`.github/workflows/ci.yml`) runs the same checks on every push and PR.
+
+## Build and preview
+
+`next build` exports a static site to `out/`.
+
+```bash
+npm run build
+npm run preview    # serves out/
+```
+
+## Deploy
+
+Hosted on Firebase Hosting (project in `.firebaserc`, config in `firebase.json`).
+
+```bash
+npm run build
+npx firebase-tools deploy --only hosting
+```
+
+## License
+
+No license is specified; all rights reserved.
