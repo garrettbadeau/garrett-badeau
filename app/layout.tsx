@@ -21,7 +21,7 @@ const image = {
 };
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://garrett-badeau.web.app"),
+  metadataBase: new URL("https://garrettbadeau.com"),
   title,
   description,
   alternates: { canonical: "/" },
