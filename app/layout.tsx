@@ -30,11 +30,10 @@ export const metadata: Metadata = {
   twitter: { card: "summary", title, description, images: [image.url] },
 };
 
-export default function RootLayout({
-  children,
-}: Readonly<{
-  children: React.ReactNode;
-}>) {
+type Props = Readonly<{ children: React.ReactNode }>;
+
+export default function RootLayout(props: Props) {
+  const { children } = props;
   return (
     <html lang="en" className={inter.variable}>
       <body>
