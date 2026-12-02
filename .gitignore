@@ -3,7 +3,6 @@ node_modules/
 out/
 
 .env*
-!.env.example
 
 *.log
 .DS_Store
@@ -13,3 +12,6 @@ out/
 
 # TypeScript build cache
 *.tsbuildinfo
+
+# Resume sources (personal details, not part of the site)
+cv/

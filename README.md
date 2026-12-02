@@ -49,4 +49,5 @@ npx firebase-tools deploy --only hosting
 
 ## License
 
-No license is specified; all rights reserved.
+The source code is released under the [MIT License](LICENSE). The photo, logos,
+and site copy are not covered by it; all rights reserved.
