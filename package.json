@@ -1,6 +1,7 @@
 {
   "name": "garrett-badeau",
   "version": "0.1.0",
+  "homepage": "https://garrettbadeau.com",
   "private": true,
   "scripts": {
     "dev": "next dev",
